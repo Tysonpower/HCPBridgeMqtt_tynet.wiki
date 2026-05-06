@@ -6,8 +6,8 @@ Here you can find all information about the HCP Bridge project.
 
 If you bought one of our tynet branded boards use the following guides:
 
-* [Quickstart Series 4](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/quickstart_series4)
-* [Quickstart Series 3](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/quickstart_series3)
+* [Quickstart Series 4 (Arduino Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/quickstart_arduino)
+* [Quickstart Series 3 (ESPHome Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/quickstart_esphome)
 * [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/upgrade_firmware)
 
 ## Firmware Information
@@ -16,4 +16,12 @@ If you bought one of our tynet branded boards use the following guides:
 * [ESPHome based (Series 3 & 4)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/esphome_firmware)
 
 ## FAQ
+
+Please look at this FAQ first if you have an issue, if this doesen't help feel free to contact us at support@tynet.eu.
+
+How can i reset the device?
+> If you use the default arduino based firmware just plugin to USB-C, after the 3V3 led is lit hold the BOOT button for more than 5 seconds and release it.
+
+How can i relfash the firmware of my board?
+> Just use our web flasher in Chrome or Edge, before using it hold the BOOT button and plugin the board via USB-C: [https://esp.tynet.eu/](https://esp.tynet.eu/)
 
