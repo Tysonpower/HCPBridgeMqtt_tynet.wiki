@@ -51,10 +51,6 @@ Now execute a bus scan on your garage door motor, this should make the PCB light
 
 If the bus scan was successful, you can connect to the Web UI and control your garage door motor, it should look like in the image below.
 
-### Series 3
-
-The SupraMatic e3 should power the pcb over RJ12 and all should be working now.
-
 <br>
 
 ## Mounting
