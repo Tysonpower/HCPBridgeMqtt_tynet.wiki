@@ -32,21 +32,36 @@ You want to use the ESPHome-based firmware? See our guide: [Getting started with
 > [!IMPORTANT]
 > DON'T connect the USB-C connector to your PC or a PSU while it's connected to the garage door motor with the RJ12 cable!
 
-### 1. connect the PCB with a RJ12 cable to the BUS port on your Hörmann garage door motor (image below, see green arrow).
+First connect the PCB with a RJ12 cable to the BUS port on your Hörmann garage door motor (image below, see green arrow).
 
 ![Garage Motor](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/blob/main/docs/Images/antrieb-min.png)
-   
-### 2. Figure out how to execute a bus scan on your model, see info below or have a look in your motors user manual.
+
+### Series 4
+Figure out how to execute a bus scan on your model, see info below or have a look in your motors user manual.
 
 **ProMatic Serie 4**
 
-Use the bottom dip switch (see image above, blue arrow) and toggle it, this will start the buss can.
+> Use the bottom dip switch (see image above, blue arrow) and toggle it, this will start the buss can.
 
 **SupraMatic E/P Serie 4**
 
-Use the Buttons to navigate to the menu 37 and execute the Bus Scan, see here: [Tor7.de - SupraMatic Bus Scan](https://www.tor7.de/news/bus-scan-beim-supramatic-serie-4-fehlercode-04-vermeiden)
+> Use the Buttons to navigate to the menu 37 and execute the Bus Scan, see here: [Tor7.de - SupraMatic Bus Scan](https://www.tor7.de/news/bus-scan-beim-supramatic-serie-4-fehlercode-04-vermeiden)
   
-### 3. execute a bus scan on your garage door motor, this should make the PCB light up (3V3) and blink rapidly (RS485 module)
-### 4. if the bus scan was successful, you can connect to the Web UI and control your garage door motor, it should look like in the image below.
+Now execute a bus scan on your garage door motor, this should make the PCB light up (3V3) and blink rapidly (RS485 module)
+
+If the bus scan was successful, you can connect to the Web UI and control your garage door motor, it should look like in the image below.
+
+### Series 3
+
+The SupraMatic e3 should power the pcb over RJ12 and all should be working now.
+
+<br>
+
+## Mounting
+
+The E3 version doesen't fit into the case of the motor most of the time.
+One of my customers created a 3D printable model to mount the board outside.
+
+Download: [Tynet E3 HCP Case](https://makerworld.com/en/models/1307115-tynet-hormann-esp-hcp-emulator-case)
 
 <img width="632" height="790" alt="image" src="https://github.com/user-attachments/assets/a3b047f2-63ca-4785-bbc7-5dc1dd7dba2c" />
