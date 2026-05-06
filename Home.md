@@ -6,9 +6,9 @@ Here you can find all information about the HCP Bridge project.
 
 If you bought one of our tynet branded boards use the following guides:
 
-* [Quickstart Series 4 (Arduino Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/quickstart_arduino)
-* [Quickstart Series 3 (ESPHome Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/quickstart_esphome)
-* [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/upgrade_firmware)
+* [Quickstart Series 4 (Arduino Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-Arduino-based-Firmware)
+* [Quickstart Series 3 (ESPHome Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-ESPHome-based-Firmware)
+* [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Upgrade-Firmware)
 
 ## Firmware Information
 
