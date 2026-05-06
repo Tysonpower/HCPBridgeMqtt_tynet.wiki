@@ -8,13 +8,15 @@ You want to use the ESPHome-based firmware? See our guide: [Getting started with
 
 ## Initial configuration
 
-### 1. Connect the PCB to power via the USB-C connector and wait a few seconds. The 3V3 LED will be lit.
+1. Connect the PCB to power via the USB-C connector and wait a few seconds. The 3V3 LED will be lit.
 
-### 2. Search and connect to the WIFI Network called "HCPBRIDGE" the PCB creates with a phone or pc using password "tynet.eu".
+2. Search and connect to the WIFI Network called "HCPBRIDGE" the PCB creates with a phone or pc using password "tynet.eu".
 
-### 3. When connected, open a web browser and go to the Web UI under the following url: http://192.168.4.1
+3. When connected, open a web browser and go to the Web UI under the following url: http://192.168.4.1
 
-### 4. Open the "Basic Configuration" tab and enter your Wi-Fi and MQTT credentials, then click save.
+4. Open the "Basic Configuration" tab and enter your Wi-Fi and MQTT credentials, then click save.
+
+5. The PCB should now be connected to your Wi-Fi. You can now check if it is reachable from your home network and if it connected to your MQTT Server.
 
 > [!NOTE]
 > The Wi-Fi password has to be ASCII characters between ASCII 32-126.
@@ -24,8 +26,6 @@ You want to use the ESPHome-based firmware? See our guide: [Getting started with
 > To disable the Wi-Fi AP just uncheck the "Enable Wifi AP" checkbox and save
 
 <img width="623" height="923" alt="image" src="https://github.com/user-attachments/assets/24f87ef3-fcfc-4585-9317-474f3acb5fb1" />
-
-### 5. The PCB should now be connected to your Wi-Fi. You can now check if it is reachable from your home network and if it connected to your MQTT Server.
 
 ## Installation
 
