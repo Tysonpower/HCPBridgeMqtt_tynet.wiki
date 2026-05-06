@@ -12,8 +12,8 @@ If you bought one of our tynet branded boards use the following guides:
 
 ## Firmware Information
 
-* [Arduino based (Series 4 only)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/arduino_firmware)
-* [ESPHome based (Series 3 & 4)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/esphome_firmware)
+* [Arduino based (Series 4 only)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Arduino-based-Firmware)
+* [ESPHome based (Series 3 & 4)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/ESPHome-based-Firmware)
 
 ## FAQ
 
