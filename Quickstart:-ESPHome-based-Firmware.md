@@ -1,12 +1,12 @@
-## Board setup
-
-### Using Wi-Fi
+## Board setup Using Wi-Fi
 
 1. Ensure your board is powered over USB-C
 2. Search and connect to the Wi-Fi that starts with `hcpbridge`
 3. Open http://192.168.4.1 when connected, login is `user: admin` and `pass: tynet.eu`
 4. Connect to your Wi-Fi network over the Web UI
 5. Your board should now be connected to your home network over Wi-Fi.
+
+<br>
 
 ## Add to Home Assistant
 
@@ -17,9 +17,27 @@ Open Home Assistant, go to Devices, here the garage door should be visible under
 > [!NOTE]
 > You can now use the PCB as is and don't need to do the following optional steps.
 
+<br>
 
-***
+## Installation
 
+> [!IMPORTANT]
+> DON'T connect the USB-C connector to your PC or a PSU while it is connected to the garage door motor with the RJ12 cable!
+
+### 1. connect the PCB with a RJ12 cable to the BUS port on your Hörmann garage door motor
+
+### 2. The SupraMatic e3 should power the pcb over RJ12 and all should be working now.
+
+<br>
+
+## Mounting
+
+The E3 version doesen't fit into the case of the motor most of the time.
+One of my customers created a 3D printable model to mount the board outside.
+
+Download: [Tynet E3 HCP Case](https://makerworld.com/en/models/1307115-tynet-hormann-esp-hcp-emulator-case)
+
+<br>
 
 ## For advanced Users
 
