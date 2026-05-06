@@ -2,25 +2,35 @@
 
 Here you can find all information about the HCP Bridge project.
 
+<br>
+
 ## Getting started
 
-If you bought a prebuilt PCB from tynet.eu you can follow these step by step guides to set up your HCP-Bridge with your Hörmann Garage Door.  
+If you bought a prebuilt PCB from tynet.eu you can follow these step by step guides to quickly set up your HCP-Bridge with your Hörmann Garage Door.  
 
-### What you need
+#### What you need
 
 * Prebuilt PCB with HCPBridge Firmware installed (installed out of the box on tynet.eu PCBs)
 * USB-C power supply
 
-### Which version of the PCB did you order from tynet.eu?
+#### Which version of the PCB did you order from tynet.eu?
 
-* [Quickstart Series 4 (Arduino Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-Arduino-based-Firmware)
-* [Quickstart Series 3 (ESPHome Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-ESPHome-based-Firmware)
+* HCPBridge for Series 4 [Quickstart Series 4 (Arduino Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-Arduino-based-Firmware)
+* HCPBridge for Series 3 [Quickstart Series 3 (ESPHome Firmware)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-ESPHome-based-Firmware)
+
+
+#### Wan't to change or reflash the Firmware?
+
 * [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Upgrade-Firmware)
+
+<br>
 
 ## Firmware Information
 
 * [Arduino based (Series 4 only)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Arduino-based-Firmware)
 * [ESPHome based (Series 3 & 4)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/ESPHome-based-Firmware)
+
+<br>
 
 ## FAQ
 
