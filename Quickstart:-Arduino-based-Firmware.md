@@ -4,7 +4,7 @@ You want to connect temperature sensors or something else? See our guide: [Conne
 
 You want to use the ESPHome-based firmware? See our guide: [Getting started with ESPHome](getting_started_esphome.md)
 
-----
+<br>
 
 ## Initial configuration
 
@@ -50,34 +50,3 @@ Use the Buttons to navigate to the menu 37 and execute the Bus Scan, see here: [
 ### 4. if the bus scan was successful, you can connect to the Web UI and control your garage door motor, it should look like in the image below.
 
 <img width="632" height="790" alt="image" src="https://github.com/user-attachments/assets/a3b047f2-63ca-4785-bbc7-5dc1dd7dba2c" />
-
-# SupraMatic 3 - preinstalled firmware (ESPHome based)
-
-PCBs from tynet.eu for the SupraMatic 3 are shipping preinstalled with ESPHome-based firmware that is a bit different.
-
-Please follow our ESPHome instructions from the "Board Setup" step: [Getting started with ESPHome](getting_started_esphome.md#board-setup)
-
-> [!NOTE]
-> The default login for the Web UI is `user: admin` and `pass: tynet.eu`
-
-## Installation
-
-> [!IMPORTANT]
-> DON'T connect the USB-C connector to your PC or a PSU while it is connected to the garage door motor with the RJ12 cable!
-
-### 1. connect the PCB with a RJ12 cable to the BUS port on your Hörmann garage door motor
-
-### 2. The SupraMatic e3 should power the pcb over RJ12 and all should be working now.
-
-## Mounting
-
-The E3 version doesen't fit into the case of the motor most of the time.
-One of my customers created a 3D printable model to mount the board outside.
-Download: [Tynet E3 HCP Case](https://makerworld.com/en/models/1307115-tynet-hormann-esp-hcp-emulator-case)
-
-
-# SupraMatic 4 - ESPHome-based firmware
-
-PCBs from tynet.eu can be used with the Series 4 ESPHome based firmware as well, just follow our instructions on getting started with ESPHome, this also includes flashing instructions if you want to upgrade from the non-ESPHome version.
-
-[Getting started with ESPHome](getting_started_esphome.md)
