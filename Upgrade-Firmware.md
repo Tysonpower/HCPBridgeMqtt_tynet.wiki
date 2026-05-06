@@ -1,10 +1,15 @@
-## Upgrade from the Arduino-based firmware
-
 Our boards all ship with an Arduino-based based firmware, which can be easily upgraded.
 
 With our web based flash tool you can either upgrade to ESPHome or update your Arduino based firmware to the newest version.
 > [!NOTE]
 > Flashing your board via this method will erase saved configurations like wifi and mqtt credentials.
+
+Follow one of our guides after Flashing based on the Firmware you choose:
+
+* HCPBridge for Series 4 [Quickstart Arduino Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-Arduino-based-Firmware)
+* HCPBridge for Series 3 & 4 [Quickstart ESPHome Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-ESPHome-based-Firmware)
+
+## Flashing process
 
 1. Press the BOOT button and connect the board to power via the USB-C connector and wait a few seconds. The 3V3 LED will be lit.
 2. Open our web flasher in Chrome or Edge: [https://esp.tynet.eu/](https://esp.tynet.eu/)
