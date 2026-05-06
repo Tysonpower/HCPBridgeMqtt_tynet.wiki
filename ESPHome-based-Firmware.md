@@ -19,7 +19,7 @@ The default login to the ESPHome provided WEBUI is user: `admin` and pass: `tyne
 - Half and vent position are available as button or switch depending on your preference
 - The vent position is not determined by a hardcoded 4% value, but by the status sent by the motor
 
-# Web UI
+## Web UI
 
 The web based interface of ESPHome is great to do the initial WiFi configuration or control the device directly from your browser.
 
