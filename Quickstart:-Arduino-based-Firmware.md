@@ -14,8 +14,6 @@ You want to use the ESPHome-based firmware? See our guide: [Getting started with
 
 ### 3. When connected, open a web browser and go to the Web UI under the following url: http://192.168.4.1
 
-![Initial WebUI](Images/webui_initial_ui.png)
-
 ### 4. Open the "Basic Configuration" tab and enter your Wi-Fi and MQTT credentials, then click save.
 
 > [!NOTE]
@@ -25,7 +23,7 @@ You want to use the ESPHome-based firmware? See our guide: [Getting started with
 > [!TIP]
 > To disable the Wi-Fi AP just uncheck the "Enable Wifi AP" checkbox and save
 
-![basic config](Images/webui_basic_config.png)
+<img width="623" height="923" alt="image" src="https://github.com/user-attachments/assets/24f87ef3-fcfc-4585-9317-474f3acb5fb1" />
 
 ### 5. The PCB should now be connected to your Wi-Fi. You can now check if it is reachable from your home network and if it connected to your MQTT Server.
 
@@ -36,7 +34,7 @@ You want to use the ESPHome-based firmware? See our guide: [Getting started with
 
 ### 1. connect the PCB with a RJ12 cable to the BUS port on your Hörmann garage door motor (image below, see green arrow).
 
-![Garage Motor](Images/antrieb-min.png)
+![Garage Motor](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/blob/main/docs/Images/antrieb-min.png)
    
 ### 2. Figure out how to execute a bus scan on your model, see info below or have a look in your motors user manual.
 
@@ -51,7 +49,7 @@ Use the Buttons to navigate to the menu 37 and execute the Bus Scan, see here: [
 ### 3. execute a bus scan on your garage door motor, this should make the PCB light up (3V3) and blink rapidly (RS485 module)
 ### 4. if the bus scan was successful, you can connect to the Web UI and control your garage door motor, it should look like in the image below.
 
-![Installation done](Images/webui_ready_and_installed.png)
+<img width="632" height="790" alt="image" src="https://github.com/user-attachments/assets/a3b047f2-63ca-4785-bbc7-5dc1dd7dba2c" />
 
 # SupraMatic 3 - preinstalled firmware (ESPHome based)
 
