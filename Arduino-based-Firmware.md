@@ -42,10 +42,19 @@ Clears all Wi-Fi, MQTT and sensor configuration. The device will restart with it
 
 ## MQTT & Home Assistant
 
-### MQTT topics (example)
-hormann/<device_id>/state -> JSON with state/position/light/temperature  
-hormann/<device_id>/command -> payloads: OPEN, CLOSE, STOP, LIGHT_TOGGLE, SET_POSITION:50  
-hormann/<device_id>/sensor/<name>  
+### MQTT topics
+`hormann/hcpbridge100/state`
+Shows the state of the door as a json object
+
+`hormann/hcpbridge100/command/door`
+Use the following payloads to control the door: `open`, `close`, `stop`, `step`
+
+`hormann/hcpbridge100/position`
+Shows the current door position in percent (0 to 100)
+
+`hormann/hcpbridge100/command/set_position`
+Set a specific position for the door in percent (0 to 100)
+
 
 
 ### Home Assistant (MQTT Auto Discovery)
