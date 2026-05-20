@@ -37,8 +37,11 @@ If you bought a prebuilt PCB from tynet.eu you can follow these step by step gui
 Please look at this FAQ first if you have an issue, if this doesen't help feel free to contact us at support@tynet.eu.
 
 How can i reset the device?
-> If you use the default arduino based firmware just plugin to USB-C, after the 3V3 led is lit hold the BOOT button for more than 5 seconds and release it.
+> If you use the default arduino based firmware just plugin to USB-C, after the 3V3 led is lit press the BOOT button more than 5 times in 6 seconds and release it.
 
 How can i relfash the firmware of my board?
-> Just use our web flasher in Chrome or Edge, before using it hold the BOOT button and plugin the board via USB-C: [https://esp.tynet.eu/](https://esp.tynet.eu/)
+> Just use our web flasher, here are detailed instructions: [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Upgrade-Firmware)
+
+My garage door sometimes stops working (Error 04)
+> This can be an issue with your wifi connection. Please check if the signal strenght is low or try the ESPHome Firmware.
 
