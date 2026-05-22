@@ -45,3 +45,6 @@ How can i relfash the firmware of my board?
 My garage door sometimes stops working (Error 04)
 > This can be an issue with your wifi connection. Please check if the signal strenght is low or try the ESPHome Firmware.
 
+What is the user to login to the webUI?
+> The user is `admin`, password `tynet.eu` or the one you set.
+
