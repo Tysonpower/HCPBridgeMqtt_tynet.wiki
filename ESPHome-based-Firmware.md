@@ -59,16 +59,11 @@ You can now enter your wifi credentials and change the name if you like.
 5. If it ask you to install the config press "SKIP".
 <img width="403" height="216" alt="image" src="https://github.com/user-attachments/assets/6b444ce9-e42b-484b-9d6e-4e61af8fbf98" />
 
-6. Click on the "EDIT" button of the device and copy the api encryption key - then exit the edit mode via the X button.
-
-<img width="448" height="195" alt="image" src="https://github.com/user-attachments/assets/3a8b36b3-b6dc-495a-833b-6627d7bdde5e" />
-
-7. click on secrets at the top right, here you need to define at least the following secrets, the api_key is the one you just copied:
+6. click on secrets at the top right, here you need to define at least the following secrets:
 
 ```
 wifi_ssid: "myWifi"
 wifi_password: "myWifiPassword"
-api_key: "myApiSecretWeCopiedAfewMinutesAgo"
 web_username: "admin"
 web_password: "tynet.eu"
 hcp_wifi_ap_password: "tynet.eu"
