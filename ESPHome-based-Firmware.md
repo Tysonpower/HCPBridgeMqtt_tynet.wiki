@@ -83,9 +83,11 @@ After you made hanges to the configuration (yaml file) of the device you need to
 1. Click the three dot menu and press "Validate" - the result should be "INFO Configuration is valid!"
 <img width="649" height="631" alt="image" src="https://github.com/user-attachments/assets/f5ea1f1e-1dcf-43e6-be2d-d3fdfe23c33d" />
 
-2. Now you can click INSTALL, select "Manual Download" to generate a bin file that can be flashed later. This process will take while...
+2. Click "install", then select "Manual download", wait for the firmware to be built, select factory format to get the .bin file
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/bc316b5e-8e84-47a2-a0fb-bd4f69eaa117">
 
-<img width="585" height="469" alt="image" src="https://github.com/user-attachments/assets/bbf39fb3-95f3-48b5-b82a-435ceac08420" />
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/efff77d5-2ae1-4152-be38-c851fb496f2b">
 
-
-
+3. Then go to [web.ESPHome.io](https://web.esphome.io/), click connect and select your ESP from the device list, click "install", select the .bin file you just downloaded and click "install".
+If it doesn't work, try it multiple times
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/5d1d382a-e449-4071-835c-67cbf3130ed4">
