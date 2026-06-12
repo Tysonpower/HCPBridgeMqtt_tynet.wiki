@@ -23,6 +23,11 @@ If you bought a prebuilt PCB from tynet.eu you can follow these step by step gui
 
 * [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Upgrade-Firmware)
 
+
+#### Wan't to connect more Sensors?
+
+* [Connecting Optional Sensors](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Connecting-Optional-Sensors)
+
 <br>
 
 ## Firmware Information
