@@ -44,6 +44,9 @@ Please look at this FAQ first if you have an issue, if this doesen't help feel f
 How can i reset the device?
 > If you use the default arduino based firmware just plugin to USB-C, after the 3V3 led is lit press the BOOT button more than 5 times in 6 seconds and release it.
 
+Does the HCP Bridge need an external power source?
+> No, it will be powered over the RJ12 port directly from you Hörmann garage door motor. USB-C Power is not needed during normal operation.
+
 How can i relfash the firmware of my board?
 > Just use our web flasher, here are detailed instructions: [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Upgrade-Firmware)
 
