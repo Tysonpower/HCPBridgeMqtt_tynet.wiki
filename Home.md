@@ -47,6 +47,9 @@ How can i reset the device?
 Does the HCP Bridge need an external power source?
 > No, it will be powered over the RJ12 port directly from you Hörmann garage door motor. USB-C Power is not needed during normal operation.
 
+My HCP Bridge reconnects/reboots sometimes, that can the cause be?
+> Most of the time this is an issue with the WIFI signal in your Garage, please check and try to improve it.
+
 How can i relfash the firmware of my board?
 > Just use our web flasher, here are detailed instructions: [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Upgrade-Firmware)
 
