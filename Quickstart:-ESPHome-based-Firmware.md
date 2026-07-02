@@ -12,7 +12,15 @@
 
 Open Home Assistant, go to Devices, here the garage door should be visible under discovered devices, just click "add".
 
-![image](https://github.com/user-attachments/assets/278d3c7b-f70f-47df-ab5e-c5430bf2f175)
+<img width="407" height="272" alt="image" src="https://github.com/user-attachments/assets/ca0a1760-f0d1-43a0-9c98-8bd2b1cf26fb" />
+
+Then confirm the box via the Submit button.
+
+<img width="565" height="225" alt="image" src="https://github.com/user-attachments/assets/925dfcf9-cc6a-4f1d-b92b-99f4a84f84fd" />
+
+Either press skip or change the device name and select an area if you like.
+
+<img width="569" height="364" alt="image" src="https://github.com/user-attachments/assets/18993f59-02bc-477e-9a92-d74ef760d779" />
 
 > [!NOTE]
 > You can now use the PCB as is and don't need to do the following optional steps.
