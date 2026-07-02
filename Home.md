@@ -59,3 +59,5 @@ My garage door sometimes stops working (Error 04)
 What is the user to login to the webUI?
 > The user is `admin`, password `tynet.eu` or the one you set.
 
+Some sensors in ESPHome show 0 values, is this an error?
+> Most Sensors are optional, it's normal that they show no useful data.
